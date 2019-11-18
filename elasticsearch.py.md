@@ -13,7 +13,7 @@ async def list(self, endpoint = None):```
 ```
 Example:
 ```python
-list(endpoint = 'products/')
+async list(endpoint = 'products/')
 ```
 
 ## store
