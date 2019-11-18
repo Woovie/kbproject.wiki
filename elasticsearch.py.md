@@ -4,7 +4,7 @@ def __init__(self, url, endpoint = None)
 ```
 Example:
 ```python
-elastic_object = ElasticSearch('https://some-es.server', )
+ElasticSearch('https://some-es.server', )
 ```
 ## list
 GET from the given ElasticSearch object, endpoint not required.
