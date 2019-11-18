@@ -1,8 +1,8 @@
 ElasticSearch class
 ```python
-__init__(self, url, endpoint = None)
+def __init__(self, url, endpoint = None):
 
-async list(self, endpoint = None)
+async def list(self, endpoint = None):
 
-async store(self, endpoint, data)
+async def store(self, endpoint, data):
 ```
