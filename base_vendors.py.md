@@ -13,10 +13,13 @@ class Vendor():
 ```
 Example:
 ```python
-vendor = Vendor({'name': 'Dixie Mech',
-    'url': 'https://dixiemech.store',
-    'scrape': True,
-    'dataname': 'dixiemech_store',
-    'uuid': '94adcef3-f143-4aa6-8c59-daf6dfe0cdce'
+vendor = Vendor({
+    "name": "Dixie Mech",
+    "url": "https://dixiemech.store",
+    "dataname": "dixiemech_store",
+    "cms": "shopify",
+    "scrape": True,
+    "currency": False,
+    "uuid": "94adcef3-f143-4aa6-8c59-daf6dfe0cdce"
 })
 ```
