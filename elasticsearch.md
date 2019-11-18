@@ -23,5 +23,5 @@ async def store(self, endpoint, data):
 ```
 Example:
 ```python
-store('products/', ['stuff', 'stuff again', 2, False])
+await store('products/', ['stuff', 'stuff again', 2, False])
 ```
