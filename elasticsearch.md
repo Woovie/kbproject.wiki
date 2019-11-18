@@ -4,4 +4,5 @@ __init__(self, url, endpoint = None)
 
 async list(self, endpoint = None)
 
-async store(self, endpoint, data)```
+async store(self, endpoint, data)
+```
