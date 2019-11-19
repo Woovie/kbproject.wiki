@@ -5,3 +5,5 @@
      * [base_vendors.py](https://github.com/Woovie/kbproject/wiki/base_vendors.py)
      * [crawl.py](https://github.com/Woovie/kbproject/wiki/crawl.py)
      * [elasticsearch.py](https://github.com/Woovie/kbproject/wiki/elasticsearch.py)
+   * Usage
+     * [Using base_vendor.py and base_cms.py](https://github.com/Woovie/kbproject/wiki/Using-base_vendor.py-and-base_cms.py)
