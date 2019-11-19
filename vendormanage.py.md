@@ -30,4 +30,5 @@ def add_vendor(name, url, cms, active, currency = False):
     vendor['uuid'] = str(uuid.uuid5(uuid.NAMESPACE_DNS, vendor['url']))
     vendors = load_vendors()
     vendors.append(vendor)
-    save_vendors(vendors)```
+    save_vendors(vendors)
+```
