@@ -15,6 +15,8 @@ def save_vendors(vendors):
 ## add_vendor
 Appends a vendor to the `config/vendors.json` file based on input. No error checking yet.
 ```python
+url_pattern = re.compile(r"https://(.*)\.(.*)")
+
 def add_vendor(name, url, cms, active, currency = False):
     vendor = {}
     vendor['name'] = name
