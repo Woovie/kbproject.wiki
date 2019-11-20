@@ -32,7 +32,8 @@ Example:
 {'_index': 'vendors', '_type': 'vendor', '_id': 'd4dbc221-de62-5da5-ad59-9f5c743d837e', '_version': 1, 'result': 'created', '_shards': {'total': 2, 'successful': 1, 'failed': 0}, '_seq_no': 8, '_primary_term': 1}
 {'_index': 'vendors', '_type': 'vendor', '_id': '5c4ccd05-e0d3-5ee6-b536-7189b2aaacfe', '_version': 1, 'result': 'created', '_shards': {'total': 2, 'successful': 1, 'failed': 0}, '_seq_no': 4, '_primary_term': 1}
 {'_index': 'vendors', '_type': 'vendor', '_id': 'f7c20fb1-a3ea-593a-bf7f-d2ce6b1e59d0', '_version': 1, 'result': 'created', '_shards': {'total': 2, 'successful': 1, 'failed': 0}, '_seq_no': 2, '_primary_term': 1}
-{'_index': 'vendors', '_type': 'vendor', '_id': 'a99ceb5a-ee06-537b-a245-26b9acc2738a', '_version': 1, 'result': 'created', '_shards': {'total': 2, 'successful': 1, 'failed': 0}, '_seq_no': 3, '_primary_term': 1}```
+{'_index': 'vendors', '_type': 'vendor', '_id': 'a99ceb5a-ee06-537b-a245-26b9acc2738a', '_version': 1, 'result': 'created', '_shards': {'total': 2, 'successful': 1, 'failed': 0}, '_seq_no': 3, '_primary_term': 1}
+```
 
 If ran again, ES updates the entries and fails on creation of the index, which is fine.
 ```bash
